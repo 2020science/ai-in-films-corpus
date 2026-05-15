@@ -307,7 +307,7 @@ This taxonomy was developed inductively from a 169-film corpus of AI cinema (192
 - **Brown & Rappert, *Contested Futures*** (Routledge, 2000)
 - **Grace Dillon's Indigenous Futurisms** (*Walking the Clouds*, Arizona, 2012) — heterogeneous-temporal vocabulary
 
-The full landscape document is at [`futures-landscape.md`](futures-landscape.md).
+The full landscape document is at [`futures-landscape.md`](futures-landscape.md). Full citations for the works named here are in [`bibliography.md`](bibliography.md).
 
 ---
 

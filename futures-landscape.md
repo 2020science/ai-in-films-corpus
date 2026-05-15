@@ -193,6 +193,8 @@ The fact that I'm already uncertain about utopia (whether pure utopia exists in 
 
 ## Sources consulted
 
+*Full citations for the works named below are in [`bibliography.md`](bibliography.md).*
+
 **Futures studies**: Dator's Manoa archetypes; Voros's futures cone; Polak's *Image of the Future*; Bell's *Foundations of Futures Studies*; Inayatullah's CLA; Schwartz/Wack scenarios; Slaughter's integral futures; Kelly's protopia; Toffler; Fergnani & Song's six-archetype SF framework; Costanza-Chock's design justice; Indigenous-futurisms (Dillon); polycrisis (Schmachtenberger, Tooze).
 
 **SF criticism**: Suvin's *Metamorphoses*; Moylan's *Demand the Impossible* and *Scraps of the Untainted Sky*; Sargent's "Three Faces of Utopianism Revisited"; Jameson's *Archaeologies of the Future*; Fisher's *Capitalist Realism* and *Ghosts of My Life*; Vint's *Bodies of Tomorrow*; Haraway's "Cyborg Manifesto" and *Staying with the Trouble*; Luckhurst's *Science Fiction*; Baccolini & Moylan's *Dark Horizons*; Sobchack's *Screening Space*.

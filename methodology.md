@@ -38,6 +38,8 @@ The corpus was assembled from multiple overlapping sources, with no single sourc
 
 The aim was breadth — particularly international breadth — without sacrificing the inclusion criteria. Many titles were considered and excluded; the working principle was "if it doesn't pass the AI-as-primary-driver test, leave it out, even if it's borderline canonical."
 
+Full citations for the named works in this section, and for the scholarship that informed the taxonomy, are in [`bibliography.md`](bibliography.md).
+
 ## Stages of construction
 
 Construction proceeded in stages, each requiring sign-off before moving forward:

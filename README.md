@@ -18,7 +18,9 @@ May 14, 2026
 | [`schema.md`](schema.md) | Comprehensive description of every JSON field |
 | [`methodology.md`](methodology.md) | How the corpus was built — inclusion criteria, sources, stages, audit, taxonomy development |
 | [`futures-landscape.md`](futures-landscape.md) | The intellectual landscape behind the futures taxonomy: futures studies, SF criticism, and AI-narrative literature |
+| [`bibliography.md`](bibliography.md) | A loose bibliography of works that informed the corpus and its taxonomies |
 | [`LICENSE`](LICENSE) | CC BY 4.0 |
+| [`CITATION.cff`](CITATION.cff) | Machine-readable citation metadata for GitHub and academic citation managers |
 
 ## Using the viewer
 
