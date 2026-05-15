@@ -38,6 +38,8 @@ Then open <http://localhost:8000/corpus-viewer.html>.
 
 The viewer supports full-text search, filtering by country / language / decade / franchise / futures-orientation / AI portrayal, click-to-filter on tags and badges, and hoverable definitions for the two classification dimensions.
 
+It's also available directly (with the current version of the corpus) at <https://andrewmaynard.net/aimoviefutures/> 
+
 ## Working with the corpus directly
 
 The corpus is a single JSON array. Every entry follows the same schema (see [`schema.md`](schema.md)). Quick example — filter to films classified as Protopia:
