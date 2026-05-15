@@ -57,6 +57,27 @@
     color: var(--ink-faint);
     font-size: 13px;
   }
+  header .header-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+  }
+  .download-btn:hover {
+    background: var(--tag-bg);
+    color: var(--accent);
+  }
+  .download-btn svg { display: block; }
   .intro {
     background: linear-gradient(180deg, #fbfaf6 0%, var(--bg) 100%);
     border-bottom: 1px solid var(--line);
@@ -539,7 +560,16 @@
     <h1>AI-in-Films Corpus</h1>
     <span class="tagline">a futures-lens reading of AI on screen</span>
   </div>
-  <span class="count" id="headerCount"></span>
+  <div class="header-right">
+    <span class="count" id="headerCount"></span>
+    <a class="download-btn" href="https://andrewmaynard.net/aimoviefutures/corpus.json" download="corpus.json" title="Download corpus.json" aria-label="Download corpus">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+    </a>
+  </div>
 </header>
 
 <section class="intro" id="intro" hidden>
@@ -631,7 +661,7 @@
 <footer>
   <div class="footer-inner">
     <p>&copy; Andrew Maynard 2026 &middot; Released under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener"><span class="cc-badge">CC BY 4.0</span></a> &mdash; share and adapt freely with attribution.</p>
-    <p>More work at <a href="https://andrewmaynard.net" target="_blank" rel="noopener">andrewmaynard.net</a>.</p>
+    <p>Updated May 14, 2026 &middot; <a href="https://andrewmaynard.net" target="_blank" rel="noopener">andrewmaynard.net</a> &middot; <a href="https://github.com/2020science/ai-in-films-corpus" target="_blank" rel="noopener">GitHub</a></p>
   </div>
 </footer>
 
