@@ -6,6 +6,8 @@ A curated international corpus of feature films (1927–2026) in which artificia
 
 Led by Andrew Maynard working with Claude Code using Opus 4.7 Max
 
+Associated Substack post: [https://www.futureofbeinghuman.com/p/ai-movies-may-be-less-dystopian-than-we-think](https://www.futureofbeinghuman.com/p/ai-movies-may-be-less-dystopian-than-we-think)
+
 May 14, 2026
 
 ## What's in the repo
