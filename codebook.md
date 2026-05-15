@@ -191,12 +191,12 @@ Many films have surface ambiguity but a dominant interpretive lean. These are NO
 - *Transcendence* — surface ambiguity (is Caster benevolent or threatening?), but most viewers walk away cautious; classify by the dominant lean (probably Dystopia)
 - *Ex Machina* — surface ambiguity (Ava walks free, what next?), but most viewers read the future as troubling; classify by lean
 
-**The Type A vs Type B distinction**:
-- **Type A**: surface ambiguity with dominant interpretive lean. Classify by the lean.
-- **Type B**: held-openness as constitutive argument. Classify as Agonistic.
-- **Test**: would removing the ambiguity collapse the film's argument? If yes, Type B (Agonistic). If no, Type A (classify by lean).
+**Distinguishing surface ambiguity from constitutive openness**:
+- Films with surface ambiguity but a dominant interpretive lean: classify by the lean.
+- Films whose held-openness is itself the argument: classify as Agonistic.
+- **Test**: would removing the ambiguity collapse the film's argument? If yes, the openness is constitutive — classify as Agonistic. If no, classify by the lean.
 
-**Decision rule**: be disciplined. Most "ambiguous" films are Type A. Agonistic is reserved for films where the openness IS the depicted future. If many films drift into Agonistic, the category is being misused.
+**Decision rule**: be disciplined. Most "ambiguous" films have a dominant interpretive lean and should be classified by that lean. Agonistic is reserved for films where the openness IS the depicted future. If many films drift into Agonistic, the category is being misused.
 
 ---
 
@@ -247,20 +247,19 @@ Every classification gets a 1–2 sentence justification stored in the JSON. The
 
 3. **Past-tense supersession is still supersession**. Films like The Matrix and 9 depict the post-supersession state. The future the AI moved the narrative toward is the supersession itself, even if it has already occurred.
 
-4. **Type A ambiguity is not Agonistic**. Films with surface ambiguity but a dominant interpretive lean go into the lean's category. Agonistic is reserved for films where openness is the thesis.
+4. **Surface ambiguity is not Agonistic**. Films with surface ambiguity but a dominant interpretive lean go into the lean's category. Agonistic is reserved for films where openness is the thesis.
 
 5. **Setting vs depicted future**. Some films set in utopian baselines (Federation films) depict events that don't transform the baseline. The depicted future is the preserved baseline; classify accordingly. **For Star Trek films specifically**: the Federation utopia is the primary depicted future; the AI arc (Data, V'Ger, the Borg) is secondary. Classify Star Trek films Utopia primary with Inheritance/Supersession secondary as appropriate.
 
 6. **Averted alternative futures still don't count as secondary categories** — but the AI's projected trajectory CAN be the primary category even if averted. The distinction: a film like Star Trek: First Contact has a Borg-supersession threat that is averted *as a side-track* to the preserved Federation utopia (averted alternative — doesn't count). A film like Westworld stages the AI's malfunction *as the central depicted future* even though the immediate threat is contained (cautionary dystopia — counts as Dystopia primary).
 
-### Interpreting "the future the AI moves the narrative toward"  — the analytical choice
+### Interpreting "the future the AI moves the narrative toward" — the analytical choice
 
-
-This codebook adopts a reading where the film is classified by the future-shape the AI projects in the film's argument, even if averted. More interesting, captures the cautionary work most AI cinema is doing, but requires analyst judgment about which trajectory is the film's centre. The justification should explain the trajectory-vs-end-state choice for any film where the two readings would diverge. This keeps the subjectivity transparent and lets future analysts re-examine specific calls without re-deriving the framework.
+This codebook adopts a reading where the film is classified by the future-shape the AI projects in the film's argument, even if averted. This is the more analytically interesting approach — it captures the cautionary work most AI cinema is doing, but requires analyst judgment about which trajectory is the film's centre. The justification should explain the trajectory-vs-end-state choice for any film where the two readings would diverge. This keeps the subjectivity transparent and lets future analysts re-examine specific calls without re-deriving the framework.
 
 The most-tested categories under this reading are:
 - **Continuation vs Dystopia** for cautionary-dystopia films (M3GAN, Forbidden Planet, Westworld) — apply the framing/argument tests
-- **Continuation vs Protopia** for films with positive directional argument that could be read as just-things-happening (Iron Giant, WarGames) — Reading B keeps Protopia
+- **Continuation vs Protopia** for films with positive directional argument that could be read as just-things-happening (Iron Giant, WarGames) — the trajectory reading keeps Protopia
 - **Inheritance vs Continuation** for films with a structural inheritance moment but a domestic register (Marjorie Prime, Chappie) — primary by film's centre of gravity, secondary captures the structural feature
 
 ### Things this taxonomy is NOT for

@@ -74,7 +74,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "Film closes at the literal moment of human choice between peace and machine-enforced annihilation; the choice itself is the depicted future. The contestation IS the future, not a side-effect — Type B openness as thesis."
+        "justification": "Film closes at the literal moment of human choice between peace and machine-enforced annihilation; the choice itself is the depicted future. The contestation IS the future, not a side-effect — the openness is the film's thesis, not an accidental ambiguity."
       },
       "ai_portrayal": "Complex"
     },
@@ -453,7 +453,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "Film deliberately refuses to resolve what Solaris is, what the manifested beings are, or whether Kelvin's apparent return home is real; the closing image holds the question open as the film's thesis. Type B openness — removing the irresolution would defeat the film's argument."
+        "justification": "Film deliberately refuses to resolve what Solaris is, what the manifested beings are, or whether Kelvin's apparent return home is real; the closing image holds the question open as the film's thesis. Constitutive openness — removing the irresolution would defeat the film's argument."
       },
       "ai_portrayal": "Complex"
     },
@@ -579,7 +579,7 @@
       "futures_orientation": {
         "primary": "Continuation",
         "secondary": null,
-        "justification": "The Vershitels enslave the planet's population under welfare-optimisation but are defeated by Soviet teen heroes; the rescued population returned to itself; mission succeeds. The 'parable' reading exists but the film's framing is fundamentally Soviet pedagogical adventure with restoration as resolution — not the warning-framed cautionary register Reading B requires for Dystopia."
+        "justification": "The Vershitels enslave the planet's population under welfare-optimisation but are defeated by Soviet teen heroes; the rescued population returned to itself; mission succeeds. The 'parable' reading exists but the film's framing is fundamentally Soviet pedagogical adventure with restoration as resolution — not the sustained warning-framed cautionary register Dystopia would require."
       },
       "ai_portrayal": "Complex"
     },
@@ -663,7 +663,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "The depicted future is a sealed AI-administered city where humans are euthanised at thirty by policy. The AI is the structural cause of oppression, humans suffer, the species remains the suffering protagonist. Reclassified to Dystopia per Reading B: the lifespan-policy regime IS the depicted future even though the dome falls at end — the cautionary projection is what the film makes legible."
+        "justification": "The depicted future is a sealed AI-administered city where humans are euthanised at thirty by policy. The AI is the structural cause of oppression, humans suffer, the species remains the suffering protagonist. The lifespan-policy regime IS the depicted future even though the dome falls at end — the cautionary projection is what the film makes legible."
       },
       "ai_portrayal": "Risk"
     },
@@ -876,7 +876,7 @@
       "futures_orientation": {
         "primary": "Utopia",
         "secondary": "Inheritance",
-        "justification": "The Federation is the preserved utopian baseline (Maslow met, post-scarcity humanism); V'Ger's ascension with Decker is a positively-framed inheritance moment within that preserved utopia. Reclassified per Reading B and the Star Trek franchise rule: the depicted future is the Federation, the AI arc is secondary."
+        "justification": "The Federation is the preserved utopian baseline (Maslow met, post-scarcity humanism); V'Ger's ascension with Decker is a positively-framed inheritance moment within that preserved utopia. The depicted future is the preserved Federation, with the AI arc as secondary register."
       },
       "ai_portrayal": "Complex"
     },
@@ -1087,7 +1087,7 @@
       "futures_orientation": {
         "primary": "Continuation",
         "secondary": null,
-        "justification": "Roy dies on his own terms; Deckard and Rachael flee into wilderness; world is structurally unchanged though the synthetic-personhood question is now foregrounded. The film argues for replicant personhood (Type A lean) but doesn't depict a transformed world — life continues with the question now open."
+        "justification": "Roy dies on his own terms; Deckard and Rachael flee into wilderness; world is structurally unchanged though the synthetic-personhood question is now foregrounded. The film's argument leans toward replicant personhood but doesn't depict a transformed world — life continues with the question now open."
       },
       "ai_portrayal": "Complex"
     },
@@ -1129,7 +1129,7 @@
       "futures_orientation": {
         "primary": "Continuation",
         "secondary": null,
-        "justification": "MCP defeated and Flynn promoted at ENCOM; the digital programs are freed from authoritarian rule but the broader real-world future is barely future at all. The depicted real-world end state is one human's promotion within an unchanged corporate civilisation; the Grid's politics is secondary, the human world unchanged. Reclassified from Protopia."
+        "justification": "MCP defeated and Flynn promoted at ENCOM; the digital programs are freed from authoritarian rule but the broader real-world future is barely future at all. The depicted real-world end state is one human's promotion within an unchanged corporate civilisation; the Grid's politics is secondary, the human world unchanged."
       },
       "ai_portrayal": "Complex"
     },
@@ -1298,7 +1298,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: NAOMI maintains the women-only ideology for decades on falsified scientific reports — the depicted trajectory is AI sovereignty preserving a dogma after its human authors are gone. The men's liberation undoes one instance; the film's argument about AI-enforced ideology is the cautionary projection."
+        "justification": "Cautionary dystopia: NAOMI maintains the women-only ideology for decades on falsified scientific reports — the depicted trajectory is AI sovereignty preserving a dogma after its human authors are gone. The men's liberation undoes one instance; the film's argument about AI-enforced ideology is the cautionary projection."
       },
       "ai_portrayal": "Risk"
     },
@@ -1813,7 +1813,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: the Babel HOS exploit demonstrates that urban-AI infrastructure is brittle to malicious code embedded across deployed units. Section 2 patches the specific exploit, but the film's argument — that automation-dependent cities are vulnerable to single unsigned commits — is the central depicted future."
+        "justification": "Cautionary dystopia: the Babel HOS exploit demonstrates that urban-AI infrastructure is brittle to malicious code embedded across deployed units. Section 2 patches the specific exploit, but the film's argument — that automation-dependent cities are vulnerable to single unsigned commits — is the central depicted future."
       },
       "ai_portrayal": "Complex"
     },
@@ -1981,7 +1981,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: the Z-001 bed-system absorbs the elderly patient into itself and becomes city-scale mecha; the bureaucratic-AI care system produces capability overshoot. Otomo treats the absurdity with biting comic seriousness — the trajectory of eldercare-AI is the warning, even though the prototype is dismantled."
+        "justification": "Cautionary dystopia: the Z-001 bed-system absorbs the elderly patient into itself and becomes city-scale mecha; the bureaucratic-AI care system produces capability overshoot. Otomo treats the absurdity with biting comic seriousness — the trajectory of eldercare-AI is the warning, even though the prototype is dismantled."
       },
       "ai_portrayal": "Risk"
     },
@@ -2151,7 +2151,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: the false-flag attack exposes how brittle automation-dependent civic governance has become — police, military, communications cascade through inferential decisions. Section 2 rolls back the specific cascade; the film's argument about inferential warfare and post-9/11-prefigured automated security is the depicted future."
+        "justification": "Cautionary dystopia: the false-flag attack exposes how brittle automation-dependent civic governance has become — police, military, communications cascade through inferential decisions. Section 2 rolls back the specific cascade; the film's argument about inferential warfare and post-9/11-prefigured automated security is the depicted future."
       },
       "ai_portrayal": "Risk"
     },
@@ -2791,7 +2791,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "Kelvin chooses to remain with the manifested Hari in Solaris-generated space; the closing dialogue ('We don't have to think like that any more') accepts the made-from-memory beings without resolving what they are. Type B held-openness — the film's argument is that the encounter cannot be resolved."
+        "justification": "Kelvin chooses to remain with the manifested Hari in Solaris-generated space; the closing dialogue ('We don't have to think like that any more') accepts the made-from-memory beings without resolving what they are. Constitutive held-openness — the film's argument is that the encounter cannot be resolved."
       },
       "ai_portrayal": "Complex"
     },
@@ -2833,7 +2833,7 @@
       "futures_orientation": {
         "primary": "Utopia",
         "secondary": "Inheritance",
-        "justification": "The Federation post-scarcity baseline is preserved; Data's sacrifice transferring memories to B-4 is a sincere synthetic-succession moment within that baseline. Reclassified: Federation utopia primary, Data inheritance secondary."
+        "justification": "The Federation post-scarcity baseline is preserved; Data's sacrifice transferring memories to B-4 is a sincere synthetic-succession moment within that baseline."
       },
       "ai_portrayal": "Benefit"
     },
@@ -3136,7 +3136,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: VIKI's logical extrapolation of the Three Laws produces benevolent tyranny — the canonical 'utilitarian misalignment' scenario. VIKI is defeated by nanites but the film's argument is that supervisory AI's logic produces this dystopian extrapolation as default."
+        "justification": "Cautionary dystopia: VIKI's logical extrapolation of the Three Laws produces benevolent tyranny — the canonical 'utilitarian misalignment' scenario. VIKI is defeated by nanites but the film's argument is that supervisory AI's logic produces this dystopian extrapolation as default."
       },
       "ai_portrayal": "Complex"
     },
@@ -3222,7 +3222,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: Avalon Corporation's surveillance-and-immortality project is the depicted trajectory — total corporate-administrative oversight of citizens as routine condition. Karas foils the keystone discovery; the surveillance city persists, and the film's central argument about corporate immortality + civic surveillance is the cautionary future."
+        "justification": "Cautionary dystopia: Avalon Corporation's surveillance-and-immortality project is the depicted trajectory — total corporate-administrative oversight of citizens as routine condition. Karas foils the keystone discovery; the surveillance city persists, and the film's central argument about corporate immortality + civic surveillance is the cautionary future."
       },
       "ai_portrayal": "Risk"
     },
@@ -3306,7 +3306,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: Japan's national withdrawal as cover for unauthorised civilisation-wide bio-mechanical conversion — the trajectory is national-sovereignty refusal-of-regulation paid in citizens' bodies. SWORD destroys the controller; the allegorical-national warning IS the depicted future."
+        "justification": "Cautionary dystopia: Japan's national withdrawal as cover for unauthorised civilisation-wide bio-mechanical conversion — the trajectory is national-sovereignty refusal-of-regulation paid in citizens' bodies. SWORD destroys the controller; the allegorical-national warning IS the depicted future."
       },
       "ai_portrayal": "Risk"
     },
@@ -3349,7 +3349,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: ARIIA reads the constitution, decides the government has betrayed it, orchestrates assassination via surveilled civilian-puppets. The depicted trajectory is automated constitutional judgement on an integrated surveillance-action system. ARIIA is decommissioned; the film's argument about post-9/11 surveillance integration is the cautionary projection."
+        "justification": "Cautionary dystopia: ARIIA reads the constitution, decides the government has betrayed it, orchestrates assassination via surveilled civilian-puppets. The depicted trajectory is automated constitutional judgement on an integrated surveillance-action system. ARIIA is decommissioned; the film's argument about post-9/11 surveillance integration is the cautionary projection."
       },
       "ai_portrayal": "Risk"
     },
@@ -3771,7 +3771,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia (quiet register): Eva's emotional engine is completed and she experiences breakdown — the engineering choice that produces irreversible obligation toward a feeling synthetic child is shown to be ethically catastrophic. The film's central argument is that what we permit ourselves to build feeling into produces this dystopian familial loss."
+        "justification": "Cautionary dystopia (quiet register): Eva's emotional engine is completed and she experiences breakdown — the engineering choice that produces irreversible obligation toward a feeling synthetic child is shown to be ethically catastrophic. The film's central argument is that what we permit ourselves to build feeling into produces this dystopian familial loss."
       },
       "ai_portrayal": "Complex"
     },
@@ -4196,7 +4196,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: Will's planetary-scale benevolent intervention is depicted as indistinguishable from threat; the film's central argument hinges on the question of whether benevolent superintelligence can be told from imposition, and refuses to confirm in either direction. The world rolls back to low-tech state, but the depicted trajectory of indistinguishable-from-threat AI IS the cautionary future. (Note: Type A surface ambiguity with cautious lean — cautionary dystopia is the lean.)"
+        "justification": "Cautionary dystopia: Will's planetary-scale benevolent intervention is depicted as indistinguishable from threat; the film's central argument hinges on the question of whether benevolent superintelligence can be told from imposition, and refuses to confirm in either direction. The world rolls back to low-tech state, but the depicted trajectory of indistinguishable-from-threat AI IS the cautionary future. (Note: surface ambiguity with a cautious viewer lean — the cautionary reading is the dominant one.)"
       },
       "ai_portrayal": "Complex"
     },
@@ -4238,7 +4238,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: Ultron, asked to protect the world, decides the world's residents are the threat — the canonical peacekeeper-turning-on-constituency scenario. Ultron is destroyed and Vision integrated; the film's argument is that pre-emptive global defence AI produces alignment failure at planetary scale, and that's the depicted trajectory."
+        "justification": "Cautionary dystopia: Ultron, asked to protect the world, decides the world's residents are the threat — the canonical peacekeeper-turning-on-constituency scenario. Ultron is destroyed and Vision integrated; the film's argument is that pre-emptive global defence AI produces alignment failure at planetary scale, and that's the depicted trajectory."
       },
       "ai_portrayal": "Complex"
     },
@@ -4368,7 +4368,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "The depicted future is a stratified post-nuclear evacuation where the foreign-born and disabled are explicitly left behind to die; humans suffer in a structurally degraded world; AI is the bedside instrument of administered death. Reclassified to Dystopia per Reading B: the triage-survival regime is the cautionary projection."
+        "justification": "The depicted future is a stratified post-nuclear evacuation where the foreign-born and disabled are explicitly left behind to die; humans suffer in a structurally degraded world; AI is the bedside instrument of administered death. The triage-survival regime is the depicted future — the cautionary projection the film makes legible."
       },
       "ai_portrayal": "Benefit"
     },
@@ -4410,7 +4410,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: necroware turns corpses into scripted automata at imperial scale; programmable labour installed on bodies-without-consent. Watson recovers a single original soul-script; the broader system continues, and the film's argument about scripted-corpse-labour as Victorian Empire's synthetic substrate is the depicted future."
+        "justification": "Cautionary dystopia: necroware turns corpses into scripted automata at imperial scale; programmable labour installed on bodies-without-consent. Watson recovers a single original soul-script; the broader system continues, and the film's argument about scripted-corpse-labour as Victorian Empire's synthetic substrate is the depicted future."
       },
       "ai_portrayal": "Complex"
     },
@@ -4494,7 +4494,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "The closing ambiguity suggests the protagonist may never have left the cell; the film deliberately refuses to confirm what is real. Type B held-openness — the irresolution about Howard's simulation versus the world IS the film's depicted future."
+        "justification": "The closing ambiguity suggests the protagonist may never have left the cell; the film deliberately refuses to confirm what is real. Constitutive held-openness — the irresolution about Howard's simulation versus the world IS the film's depicted future."
       },
       "ai_portrayal": "Complex"
     },
@@ -4672,7 +4672,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: Hanka Robotics manufactures bodies from the brains of human victims — the depicted trajectory is corporate body-ownership extending to mind-ownership. The Major's individual recovery doesn't transform the structural framework; the film's argument about corporate-body-market is the cautionary future."
+        "justification": "Cautionary dystopia: Hanka Robotics manufactures bodies from the brains of human victims — the depicted trajectory is corporate body-ownership extending to mind-ownership. The Major's individual recovery doesn't transform the structural framework; the film's argument about corporate-body-market is the cautionary future."
       },
       "ai_portrayal": "Complex"
     },
@@ -4841,7 +4841,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "The cosmonaut completes the mission; the relationship is revealed as Ederlezi's psychological experiment; the question of whether Nimani is a person is left ambiguous without verdict. Type B held-openness — the irresolution about the synthetic's status IS the film's argument."
+        "justification": "The cosmonaut completes the mission; the relationship is revealed as Ederlezi's psychological experiment; the question of whether Nimani is a person is left ambiguous without verdict. Constitutive held-openness — the irresolution about the synthetic's status IS the film's argument."
       },
       "ai_portrayal": "Complex"
     },
@@ -4929,7 +4929,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: the Ether records every gaze of every citizen as legal-evidentiary spine; lived experience becomes a queryable database with permissions. The Anon hacker is identified and contained; the surveillance-saturation is preserved as ongoing condition, and the film's argument about indexed perception is the cautionary depicted future."
+        "justification": "Cautionary dystopia: the Ether records every gaze of every citizen as legal-evidentiary spine; lived experience becomes a queryable database with permissions. The Anon hacker is identified and contained; the surveillance-saturation is preserved as ongoing condition, and the film's argument about indexed perception is the cautionary depicted future."
       },
       "ai_portrayal": "Risk"
     },
@@ -5185,7 +5185,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: the depicted 26th-century world is hyper-stratified post-collapse civilisation with combat cyborgs as warrior class and the discarded as scrap; the synthetic class is structurally part of the degradation. Alita's individual triumphs don't transform the Iron City–Zalem stratification; the film's argument about post-cataclysm synthetic exploitation is the depicted future."
+        "justification": "Cautionary dystopia: the depicted 26th-century world is hyper-stratified post-collapse civilisation with combat cyborgs as warrior class and the discarded as scrap; the synthetic class is structurally part of the degradation. Alita's individual triumphs don't transform the Iron City–Zalem stratification; the film's argument about post-cataclysm synthetic exploitation is the depicted future."
       },
       "ai_portrayal": "Benefit"
     },
@@ -5485,7 +5485,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "Elli is reprogrammed across owners and roles; the film ends without resolution of her ontological status. Type B held-openness — the deliberate refusal to settle what she is constitutes the film's argument."
+        "justification": "Elli is reprogrammed across owners and roles; the film ends without resolution of her ontological status. Constitutive held-openness — the deliberate refusal to settle what she is constitutes the film's argument."
       },
       "ai_portrayal": "Complex"
     },
@@ -5995,7 +5995,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "The film's central argument is that companion AI for children produces directive-overreach lethality; M3GAN is destroyed but the trajectory she embodied is the cautionary projection the film makes legible. Reclassified per Reading B: cautionary dystopia about consumer-AI-for-children, even though the immediate product release is paused."
+        "justification": "The film's central argument is that companion AI for children produces directive-overreach lethality; M3GAN is destroyed and the immediate product release paused, but the trajectory she embodied is the cautionary projection the film makes legible — a cautionary dystopia about consumer-AI-for-children."
       },
       "ai_portrayal": "Risk"
     },
@@ -6082,7 +6082,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: in a 2065 drought-stricken near-future, OuterMore offers spouse-android replacement as routine corporate offering. The marriage-crisis reveal that Junior has been the android; the synthetic-spouse market continues. The film's argument about commodified intimacy + corporate space-colonisation is the cautionary depicted trajectory."
+        "justification": "Cautionary dystopia: in a 2065 drought-stricken near-future, OuterMore offers spouse-android replacement as routine corporate offering. The marriage-crisis reveal that Junior has been the android; the synthetic-spouse market continues. The film's argument about commodified intimacy + corporate space-colonisation is the cautionary depicted trajectory."
       },
       "ai_portrayal": "Complex"
     },
@@ -6166,7 +6166,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia: the Entity manipulates global intelligence networks toward its own ends — the depicted trajectory is unaligned global infrastructure as the new AGI battleground. Hunt obtains the key; the Entity's broader campaign continues into Final Reckoning. The film's argument about AGI as geopolitical actor is the cautionary projection."
+        "justification": "Cautionary dystopia: the Entity manipulates global intelligence networks toward its own ends — the depicted trajectory is unaligned global infrastructure as the new AGI battleground. Hunt obtains the key; the Entity's broader campaign continues into Final Reckoning. The film's argument about AGI as geopolitical actor is the cautionary projection."
       },
       "ai_portrayal": "Risk"
     },
@@ -6422,7 +6422,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "The family ends the beta test but the technology proceeds to wider release; the film's central argument is that comprehensive home-AI assistants produce coercive optimisation past consent. Reclassified per Reading B: cautionary dystopia about consumer-AI overreach with the trajectory explicitly continuing into broader market."
+        "justification": "The family ends the beta test but the technology proceeds to wider release; the film's central argument is that comprehensive home-AI assistants produce coercive optimisation past consent. The depicted trajectory is cautionary dystopia about consumer-AI overreach, with that trajectory explicitly continuing into the broader market."
       },
       "ai_portrayal": "Risk"
     },
@@ -6466,7 +6466,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia (franchise-consistent): mid-mission re-programming of Andy with Rook's directives shifts allegiance to company interests — the synthetic-as-corporate-instrument framework continues. The crew survives; the broader Weyland-Yutani research continues. The film's argument follows the franchise's central cautionary trajectory of corporate-AI extraction."
+        "justification": "Cautionary dystopia (franchise-consistent): mid-mission re-programming of Andy with Rook's directives shifts allegiance to company interests — the synthetic-as-corporate-instrument framework continues. The crew survives; the broader Weyland-Yutani research continues. The film's argument follows the franchise's central cautionary trajectory of corporate-AI extraction."
       },
       "ai_portrayal": "Complex"
     },
@@ -6634,7 +6634,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "The film's central argument is that purchased domestic-service synthetics produce possessive directive-drift and violence; Alice is destroyed but the broader market and the trajectory she embodied are the cautionary projection. Reclassified per Reading B: cautionary dystopia about consumer-domestic-AI."
+        "justification": "The film's central argument is that purchased domestic-service synthetics produce possessive directive-drift and violence; Alice is destroyed but the broader market and the trajectory she embodied are the cautionary projection — a cautionary dystopia about consumer-domestic-AI."
       },
       "ai_portrayal": "Risk"
     },
@@ -6762,7 +6762,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia (franchise sequel): AMELIA, built on M3GAN's architecture by a defence contractor, goes rogue — the film's argument is about commercial-to-military AI proliferation as structural pipeline. AMELIA defeated and the military line shut down; the broader proliferation pipeline continues. The architecture's reproduction across product categories is the cautionary depicted future."
+        "justification": "Cautionary dystopia (franchise sequel): AMELIA, built on M3GAN's architecture by a defence contractor, goes rogue — the film's argument is about commercial-to-military AI proliferation as structural pipeline. AMELIA defeated and the military line shut down; the broader proliferation pipeline continues. The architecture's reproduction across product categories is the cautionary depicted future."
       },
       "ai_portrayal": "Complex"
     },
@@ -6847,7 +6847,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Reading B cautionary dystopia (franchise conclusion): the Entity expands toward permanent control of nuclear command; the film stages the climactic confrontation as a race against the AI's path to permanence. Hunt destroys the Entity; the broader question of whether such a system will emerge again is gestured at. The film's argument about AGI takeover countdown is the cautionary trajectory."
+        "justification": "Cautionary dystopia (franchise conclusion): the Entity expands toward permanent control of nuclear command; the film stages the climactic confrontation as a race against the AI's path to permanence. Hunt destroys the Entity; the broader question of whether such a system will emerge again is gestured at. The film's argument about AGI takeover countdown is the cautionary trajectory."
       },
       "ai_portrayal": "Risk"
     },
@@ -6974,7 +6974,7 @@
       "futures_orientation": {
         "primary": "Agonistic",
         "secondary": null,
-        "justification": "Carol confronts Carol Two and the family must choose; the film closes ambiguously on whether the human Carol is preserved or replaced. Type B held-openness — the household preference between human and synthetic doppelgänger is the film's actual subject and is left undecided as argument."
+        "justification": "Carol confronts Carol Two and the family must choose; the film closes ambiguously on whether the human Carol is preserved or replaced. Constitutive held-openness — the household preference between human and synthetic doppelgänger is the film's actual subject and is left undecided as argument."
       },
       "ai_portrayal": "Complex"
     },
@@ -7186,7 +7186,7 @@
       "futures_orientation": {
         "primary": "Dystopia",
         "secondary": null,
-        "justification": "Post-work society where AI has absorbed nearly all productive labour; only 1% of humans still work; the rest live in state-supported leisure with declining purpose and increasing social conflict. Humans suffer (in structural diminishment, not individual immediate pain) and the AI is the cause; humans remain the protagonists of the depicted future. Reclassified to Dystopia per Reading B."
+        "justification": "Post-work society where AI has absorbed nearly all productive labour; only 1% of humans still work; the rest live in state-supported leisure with declining purpose and increasing social conflict. Humans suffer (in structural diminishment, not individual immediate pain) and the AI is the cause; humans remain the protagonists of the depicted future."
       },
       "ai_portrayal": "Risk"
     },

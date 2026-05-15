@@ -80,19 +80,16 @@ The futures-orientation taxonomy was developed inductively from the corpus rathe
 3. **Inductive synthesis**: an eight-category framework was finalized — Dystopia, Utopia (Maslow-bounded), Protopia, Continuation, Inheritance, Supersession, Heterogeneous, Agonistic — with definitions, key markers, exemplars, counter-examples, and decision rules. The full codebook is at [`codebook.md`](codebook.md).
 4. **Application to the corpus**: every film was classified with a primary category (and where appropriate, a secondary), accompanied by a short justification stored in the JSON.
 
-### Reading B (the analytical choice)
+### Trajectory, not strict end-state
 
-Two interpretive readings of "the future the AI moves the narrative toward" are possible:
+The taxonomy classifies films by the future-shape the AI projects in the film's argument, even when the immediate plot averts that future. The alternative — classifying by where things actually stand at film's end — would be cleaner and more inter-rater reliable, but would lose much of what AI cinema is doing analytically. A cautionary film where the AI threat is contained at the last minute is still showing a cautionary trajectory; the intervention that defeats the threat is the warning's response, not a denial of the projection.
 
-- **Reading A (strict end-state)**: classify by where things actually stand at film's end. Cleaner, more inter-rater reliable.
-- **Reading B (trajectory the AI makes legible)**: classify by the future-shape the AI projects in the film's argument, even if the immediate plot averts it. Captures more of what films are *doing* analytically; requires more analyst judgment.
-
-**The codebook adopts Reading B.** The two key tests for ambiguous cases:
+The two key tests for ambiguous cases:
 
 - *Framing test*: does the film frame the AI's trajectory as warning, or as background condition? If warning, classify by the warning.
 - *Argument test*: would the film's argument lose its central claim if the trajectory weren't dystopian (or utopian, etc.)? If yes, classify by the trajectory.
 
-The choice is documented in the codebook because it is the most consequential subjective decision in the framework. Readers who prefer Reading A can re-examine specific calls without re-deriving the framework.
+The choice is documented in the codebook because it is the most consequential subjective decision in the framework. Readers who prefer a strict end-state reading can re-examine specific calls without re-deriving the framework.
 
 ## AI portrayal addition
 
@@ -115,6 +112,6 @@ The dominance of Complex contradicts the common assumption that screen AI is ove
 
 - **Coverage**: the corpus is broader than typical English-language lists but is not exhaustive. Particular gaps: African cinema, Middle Eastern cinema, Southeast Asian cinema beyond Japan/Korea/China, and recent direct-to-streaming releases that have not yet entered the cataloguing infrastructure.
 - **Inclusion judgments**: "AI as primary plot driver" is a judgment call. Films at the boundary (a single AI character in an otherwise-non-AI film, or AI as one element among many in a busy SF setting) may be in or out depending on a defensible reading. The discipline was to include only films where removing the AI would substantively change what the film is *about*.
-- **Classification subjectivity**: the futures-orientation taxonomy under Reading B is interpretive. Different analysts will draw the line between cautionary Dystopia and post-resolution Continuation differently. The per-film justifications are intended to make these calls inspectable; the goal is transparency rather than false objectivity.
+- **Classification subjectivity**: the futures-orientation taxonomy is interpretive — it relies on judgments about the trajectory each film makes legible, not on strict end-states. Different analysts will draw the line between cautionary Dystopia and post-resolution Continuation differently. The per-film justifications are intended to make these calls inspectable; the goal is transparency rather than false objectivity.
 - **`critical_context` reliability**: as discussed above, this field should be treated as a guide rather than a verified citation list.
 - **Translation and titles**: original-language titles are provided where known; transliteration follows common usage; a small number of regional titles may have variant romanizations elsewhere.

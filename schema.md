@@ -152,7 +152,7 @@ The `analyses` object holds the layered classifications applied to the corpus. C
 
 ### `analyses.futures_orientation`
 - **Type**: object (required)
-- **Description**: classification of the *type of future the AI in the film moves the narrative toward*, under Reading B (trajectory the AI makes legible, not strict end-state).
+- **Description**: classification of the *type of future the AI in the film moves the narrative toward* — the trajectory the AI makes legible in the film's argument, not the strict end-state where the immediate plot may have averted that trajectory.
 
 #### `analyses.futures_orientation.primary`
 - **Type**: string (required)

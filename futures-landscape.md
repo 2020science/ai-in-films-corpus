@@ -103,19 +103,19 @@ This is the strongest existing vocabulary for our **heterogeneous futures** cate
 
 ## 7. Addressing the ambiguity question directly
 
-You asked: where there is ambiguity in a film, do interpretations point one way, or is "unresolved/open" a category in its own right?
+A central question for the taxonomy: where there is ambiguity in a film, do interpretations point one way, or is "unresolved/open" a category in its own right?
 
 **The honest answer is: both, and they need to be distinguished.**
 
 There are two kinds of films our corpus contains that look superficially similar but operate differently:
 
-**Type A — Films with a dominant interpretive lean despite surface ambiguity.** Transcendence ends with the AI destroying itself; most viewers walk away cautious about the technology even though the film resists confirming the AI was malevolent. Ex Machina ends with Ava walking free; most viewers read the future as troubled even though the film doesn't depict catastrophe. These films are *received* with a lean even where they are *delivered* with ambiguity. They should be classified by the dominant lean, with a note that the surface is ambiguous.
+**Surface-ambiguous films with a dominant interpretive lean.** Transcendence ends with the AI destroying itself; most viewers walk away cautious about the technology even though the film resists confirming the AI was malevolent. Ex Machina ends with Ava walking free; most viewers read the future as troubled even though the film doesn't depict catastrophe. These films are *received* with a lean even where they are *delivered* with ambiguity. They should be classified by the dominant lean, with a note that the surface is ambiguous.
 
-**Type B — Films whose openness is constitutive of their argument.** The Animatrix's "Second Renaissance" tells the AI-vs-human war from both sides as a way of arguing that the question itself was wrong — to resolve the moral case in either direction is to miss the film's point. The Day the Earth Stood Still ends at the moment of human choice, refusing to show what is chosen. These films are not held-open by accident; held-openness *is* what they depict. They need their own category.
+**Constitutively-open films whose held-openness is the argument.** The Animatrix's "Second Renaissance" tells the AI-vs-human war from both sides as a way of arguing that the question itself was wrong — to resolve the moral case in either direction is to miss the film's point. The Day the Earth Stood Still ends at the moment of human choice, refusing to show what is chosen. These films are not held-open by accident; held-openness *is* what they depict. They need their own category.
 
-The literature supports this distinction. Moylan's "critical dystopia" is essentially Type B — the open ending is the genre marker. Mouffe's "agonistic" is Type B at the political-theory level. Brown/Rappert's "contested futures" is Type B at the STS level. The Type-A films are not described well by any of these because they *resolve* their ambiguity in reception even if not in narrative.
+The literature supports this distinction. Moylan's "critical dystopia" is essentially the constitutively-open kind — the open ending is the genre marker. Mouffe's "agonistic" is constitutively-open at the political-theory level. Brown/Rappert's "contested futures" is constitutively-open at the STS level. The surface-ambiguous films are not described well by any of these because they *resolve* their ambiguity in reception even if not in narrative.
 
-**Practical implication for the taxonomy**: we need a category called something like *agonistic* or *constitutively open* for Type B films. Type A films get classified by their dominant lean. The discipline is to not let Type A creep into the open-category — we should be willing to commit Type A films to a primary classification even when the surface is ambiguous, because the reception lean is real signal.
+**Practical implication for the taxonomy**: a category is needed — something like *agonistic* or *constitutively open* — for the films whose openness is constitutive. Surface-ambiguous films get classified by their dominant lean. The discipline is to not let surface ambiguity creep into the open-category — surface-ambiguous films should be committed to a primary classification even when the surface is ambiguous, because the reception lean is real signal.
 
 ## 8. Where the vocabulary genuinely falls short — the *messy continuation* future
 
@@ -150,7 +150,7 @@ Based on the research, my working hypothesis for the taxonomy's structure is:
 4. **Continuation** — future as the present plus AI; banal, intimate, structurally unchanged. (Her, Robot & Frank, After Yang, Marjorie Prime, Brian and Charles)
 5. **Inversion / Inheritor** — humans displaced or transcended; AI or synthetic continues as the unit of futurity. (A.I. Artificial Intelligence, Ghost in the Shell 1995, Aniara, possibly Mickey 17)
 6. **Heterogeneous** — multiple distinct futures coexisting in the same film without synthesis. (Blade Runner 2049, Expelled from Paradise, The Creator, Wandering Earth)
-7. **Agonistic / constitutively open** — film holds the question open as its thesis; future is not unresolved by accident but by argument. (The Animatrix's Second Renaissance, Transcendence as Type B reading, Day the Earth Stood Still)
+7. **Agonistic / constitutively open** — film holds the question open as its thesis; future is not unresolved by accident but by argument. (The Animatrix's Second Renaissance, possibly Transcendence under a constitutively-open reading, Day the Earth Stood Still)
 
 **Secondary inputs (optional, not required for every film):**
 
@@ -167,8 +167,8 @@ Based on the research, my working hypothesis for the taxonomy's structure is:
 
 Before committing, the working hypothesis needs to:
 
-1. **Pass the tent-pole test** — produce intuitively correct classifications for 10–15 "obvious" films I'd nominate jointly with you
-2. **Distinguish Type A and Type B ambiguity correctly** — does the line between "Transcendence as cautious dystopia" and "The Animatrix's Second Renaissance as agonistic" hold under pressure?
+1. **Pass the tent-pole test** — produce intuitively correct classifications for 10–15 "obvious" reference films
+2. **Distinguish surface-ambiguity from constitutive-openness correctly** — does the line between "Transcendence as cautious dystopia" and "The Animatrix's Second Renaissance as agonistic" hold under pressure?
 3. **Handle the unclear cases** — what does Star Trek: First Contact get? (Has both Borg-as-inversion-threat AND Data's transformation arc — heterogeneous?) What does M3GAN get? (Dystopian threat averted = dystopia? Or continuation since the world is otherwise unchanged?)
 4. **Survive the international and animation diversity** — Patlabor 2, Wandering Earth, Vexille, Kalki 2898 AD have different structural assumptions about future-shape from Anglophone cinema
 5. **Be simple enough to be useful** — seven categories with optional modifiers is the limit of "clean"; more would re-introduce the creep
@@ -185,9 +185,9 @@ I'd nominate as tent-poles:
 - **Continuation**: Her, Robot & Frank, After Yang, Marjorie Prime
 - **Inversion / Inheritor**: A.I. Artificial Intelligence, Ghost in the Shell 1995, Aniara
 - **Heterogeneous**: Blade Runner 2049, Expelled from Paradise
-- **Agonistic / open**: The Animatrix's Second Renaissance, Transcendence (or is this Type A?), Day the Earth Stood Still
+- **Agonistic / open**: The Animatrix's Second Renaissance, Transcendence (or is this surface-ambiguous?), Day the Earth Stood Still
 
-The fact that I'm already uncertain about utopia (whether pure utopia exists in the corpus at all) and about Transcendence (Type A or Type B?) is itself useful signal — those uncertainties are exactly the cases that will sharpen the categories during induction.
+The fact that I'm already uncertain about utopia (whether pure utopia exists in the corpus at all) and about Transcendence (surface-ambiguous or constitutively-open?) is itself useful signal — those uncertainties are exactly the cases that will sharpen the categories during induction.
 
 ---
 
