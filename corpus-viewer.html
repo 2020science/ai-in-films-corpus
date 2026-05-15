@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI-in-Films Corpus Viewer</title>
+<style>
+  :root {
+    --bg: #faf9f7;
+    --surface: #ffffff;
+    --ink: #1a1a1a;
+    --ink-soft: #555;
+    --ink-faint: #888;
+    --line: #e5e3df;
+    --accent: #2a5d8f;
+    --tag-bg: #eef2f6;
+    --tag-ink: #2a5d8f;
+    --note-bg: #fff8e6;
+    --note-line: #e6d8a5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+  header h1 {
+    font-size: 17px;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  header .tagline {
+    color: var(--ink-faint);
+    font-size: 13px;
+    font-style: italic;
+  }
+  header .count {
+    color: var(--ink-faint);
+    font-size: 13px;
+  }
+  .intro {
+    background: linear-gradient(180deg, #fbfaf6 0%, var(--bg) 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 28px 28px 24px;
+  }
+  .intro-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .intro h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .intro p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    max-width: 780px;
+  }
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 28px 80px;
+  }
+  .controls {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+  }
+  .controls label {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    color: var(--ink-soft);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .controls .label-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .info {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #c0c0c0;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: help;
+    position: relative;
+    text-transform: none;
+    letter-spacing: 0;
+    line-height: 1;
+    user-select: none;
+  }
+  .info:hover { background: var(--accent); }
+  .info:hover::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2a2a2a;
+    color: #fff;
+    padding: 9px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    width: 300px;
+    z-index: 100;
+    line-height: 1.55;
+    pointer-events: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  .info:hover::before {
+    content: '';
+    position: absolute;
+    bottom: calc(100% + 3px);
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #2a2a2a;
+    z-index: 100;
+    pointer-events: none;
+  }
+  .controls .full {
+    grid-column: 1 / -1;
+  }
+  .controls input[type="search"],
+  .controls input[type="number"],
+  .controls select {
+    margin-top: 4px;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    background: #fff;
+  }
+  .controls input[type="search"]:focus,
+  .controls input[type="number"]:focus,
+  .controls select:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+    border-color: var(--accent);
+  }
+  .controls .checkbox-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 14px;
+    color: var(--ink);
+    font-weight: normal;
+  }
+  .controls .checkbox-row input { margin: 0; }
+  .controls .actions {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 4px;
+    border-top: 1px solid var(--line);
+    margin-top: 4px;
+  }
+  .controls button {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 4px 8px;
+  }
+  .controls button:hover { text-decoration: underline; }
+  .results-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 12px;
+    color: var(--ink-soft);
+    font-size: 13px;
+  }
+  .film {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+  }
+  .film-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .film-head h2 {
+    font-size: 17px;
+    margin: 0;
+    font-weight: 600;
+  }
+  .film-head .year { color: var(--ink-faint); font-weight: 500; }
+  .film-head .original {
+    color: var(--ink-faint);
+    font-style: italic;
+    font-size: 14px;
+  }
+  .film-meta {
+    color: var(--ink-soft);
+    font-size: 13px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .film-meta .pill {
+    cursor: pointer;
+    color: var(--accent);
+  }
+  .film-meta .pill:hover { text-decoration: underline; }
+  .film-ai {
+    font-size: 14px;
+    margin: 8px 0;
+  }
+  .film-ai .lbl {
+    font-weight: 600;
+    color: var(--ink-soft);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: inline-block;
+    min-width: 78px;
+    margin-right: 4px;
+  }
+  .film-syn {
+    margin: 10px 0;
+    color: var(--ink);
+  }
+  .film-future {
+    margin: 12px 0;
+    padding: 10px 14px;
+    background: #f1f6fb;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 5px 5px 0;
+    font-size: 14px;
+    color: #1d3a5a;
+  }
+  .film-future .lbl {
+    font-weight: 600;
+    color: var(--accent);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: block;
+    margin-bottom: 3px;
+  }
+  .film-world {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #f7f5ef;
+    border-left: 3px solid #9a8b6d;
+    border-radius: 0 5px 5px 0;
+    font-size: 14px;
+    color: #4a4232;
+  }
+  .film-resolution {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #f4ede5;
+    border-left: 3px solid #8b6240;
+    border-radius: 0 5px 5px 0;
+    font-size: 14px;
+    color: #4a3320;
+  }
+  .film-tone {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #f3eff4;
+    border-left: 3px solid #6e5f7d;
+    border-radius: 0 5px 5px 0;
+    font-size: 14px;
+    color: #3e3548;
+    font-style: italic;
+  }
+  .film-critical {
+    margin: 10px 0;
+    padding: 6px 11px;
+    background: #f4f4f4;
+    border-left: 2px solid #b0b0b0;
+    border-radius: 0 4px 4px 0;
+    font-size: 12.5px;
+    color: #555;
+    line-height: 1.5;
+  }
+  .film-world .lbl,
+  .film-resolution .lbl,
+  .film-tone .lbl,
+  .film-critical .lbl {
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: block;
+    margin-bottom: 3px;
+  }
+  .film-world .lbl { color: #6b5d3f; }
+  .film-resolution .lbl { color: #6b4828; }
+  .film-tone .lbl { color: #4f4361; font-style: normal; }
+  .film-critical .lbl { color: #777; }
+
+  /* Classification block — futures_orientation + ai_portrayal */
+  .film-classifications {
+    margin: 12px 0 8px;
+    padding: 10px 12px;
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .classif-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 13px;
+  }
+  .classif-row .lbl {
+    font-weight: 600;
+    color: #555;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    min-width: 110px;
+  }
+  .classif-justification {
+    font-size: 12.5px;
+    color: #555;
+    line-height: 1.5;
+    margin-top: 2px;
+    padding-left: 6px;
+    border-left: 2px solid #ddd;
+  }
+  .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid transparent;
+  }
+  .badge:hover { opacity: 0.85; }
+  .badge.secondary {
+    opacity: 0.7;
+    font-size: 11px;
+  }
+  /* Futures-orientation badge colors */
+  .badge-Dystopia      { background: #fce4e4; color: #8b1f1f; border-color: #f0b0b0; }
+  .badge-Continuation  { background: #ececec; color: #444; border-color: #c4c4c4; }
+  .badge-Inheritance   { background: #e3eef7; color: #1d3a5a; border-color: #b6cce0; }
+  .badge-Protopia      { background: #e6f2e3; color: #2d5828; border-color: #b6d9af; }
+  .badge-Heterogeneous { background: #f0e7f5; color: #4a2960; border-color: #d4bce0; }
+  .badge-Agonistic     { background: #fff1d6; color: #7a4f15; border-color: #e8c97a; }
+  .badge-Utopia        { background: #fff7d6; color: #6b5b1a; border-color: #e0d18a; }
+  .badge-Supersession  { background: #f5dada; color: #5e1d1d; border-color: #d68b8b; }
+  /* AI portrayal badge colors */
+  .badge-Risk    { background: #fbe5e0; color: #7a2a1a; border-color: #ecb5a4; }
+  .badge-Benefit { background: #e0f1e3; color: #1d5727; border-color: #a8d4ae; }
+  .badge-Neutral { background: #efefef; color: #555; border-color: #c8c8c8; }
+  .badge-Complex { background: #ece6f3; color: #3e2860; border-color: #c2b3d8; }
+  .themes {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .theme {
+    background: var(--tag-bg);
+    color: var(--tag-ink);
+    padding: 3px 9px;
+    border-radius: 12px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .theme:hover { background: #dde6ee; }
+  .notes {
+    margin-top: 12px;
+    background: var(--note-bg);
+    border: 1px solid var(--note-line);
+    border-left: 3px solid #c9a83c;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #5a4a1a;
+  }
+  .notes .lbl {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: #806020;
+    margin-right: 4px;
+  }
+  mark {
+    background: #fff3a0;
+    color: inherit;
+    padding: 0 1px;
+    border-radius: 2px;
+  }
+  .empty {
+    text-align: center;
+    color: var(--ink-faint);
+    padding: 60px 20px;
+  }
+  #loader {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 40px;
+    background: var(--surface);
+    border: 2px dashed var(--line);
+    border-radius: 12px;
+    text-align: center;
+    color: var(--ink-soft);
+  }
+  #loader.dragover {
+    border-color: var(--accent);
+    background: #f0f6ff;
+  }
+  #loader h2 {
+    margin: 0 0 8px;
+    color: var(--ink);
+    font-size: 16px;
+  }
+  #loader p { margin: 8px 0; font-size: 14px; }
+  #loader input { display: none; }
+  #loader label {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 8px 18px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  #loader .err {
+    color: #b03030;
+    font-size: 13px;
+    margin-top: 12px;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    background: var(--surface);
+    padding: 22px 28px 28px;
+    margin-top: 40px;
+    color: var(--ink-soft);
+    font-size: 13px;
+  }
+  footer .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 14px;
+    align-items: baseline;
+  }
+  footer p { margin: 4px 0; }
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  footer a:hover { text-decoration: underline; }
+  footer .cc-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    padding: 1px 6px;
+    border-radius: 3px;
+    color: var(--ink-soft);
+  }
+  @media (max-width: 700px) {
+    .controls { grid-template-columns: 1fr 1fr; }
+    header { padding: 12px 18px; }
+    main { padding: 18px; }
+    .intro { padding: 22px 18px 18px; }
+    .intro h2 { font-size: 19px; }
+    footer { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>AI-in-Films Corpus</h1>
+    <span class="tagline">a futures-lens reading of AI on screen</span>
+  </div>
+  <span class="count" id="headerCount"></span>
+</header>
+
+<section class="intro" id="intro" hidden>
+  <div class="intro-inner">
+    <h2>Browsing AI in cinema, 1927–2026</h2>
+    <p>A curated international corpus of feature films in which artificial intelligence is a primary plot driver. Each entry is annotated for the kind of future the film depicts and how AI is portrayed within it, supporting comparative reading across decades, regions, and visions of what AI might mean for the human prospect.</p>
+  </div>
+</section>
+
+<div id="loader">
+  <h2>Load corpus.json</h2>
+  <p>Drop the file here, or pick it manually.</p>
+  <label for="fileInput">Choose corpus.json</label>
+  <input type="file" id="fileInput" accept=".json,application/json">
+  <div class="err" id="loadErr"></div>
+</div>
+
+<main id="app" hidden>
+  <div class="controls">
+    <label class="full">
+      Search (title, synopsis, themes, notes, AI type/role)
+      <input type="search" id="q" placeholder="e.g. uploaded, alignment, replicant, Japan">
+    </label>
+    <label>
+      Country
+      <select id="fCountry"><option value="">All</option></select>
+    </label>
+    <label>
+      Language
+      <select id="fLanguage"><option value="">All</option></select>
+    </label>
+    <label>
+      Decade
+      <select id="fDecade"><option value="">All</option></select>
+    </label>
+    <label>
+      Franchise
+      <select id="fFranchise"><option value="">All</option></select>
+    </label>
+    <label>
+      <span class="label-row">Future <span class="info" data-tip="The kind of future the film positions through its AI. Eight categories: Dystopia (cautionary), Continuation (status quo extended), Protopia (incremental gains), Inheritance (welcomed succession by AI), Supersession (forced replacement), Utopia (stable flourishing, Maslow-bounded), Heterogeneous (multiple modes coexisting), Agonistic (productive ongoing conflict).">?</span></span>
+      <select id="fFuture">
+        <option value="">All</option>
+        <option value="Dystopia">Dystopia</option>
+        <option value="Continuation">Continuation</option>
+        <option value="Inheritance">Inheritance</option>
+        <option value="Protopia">Protopia</option>
+        <option value="Heterogeneous">Heterogeneous</option>
+        <option value="Agonistic">Agonistic</option>
+        <option value="Utopia">Utopia</option>
+        <option value="Supersession">Supersession</option>
+      </select>
+    </label>
+    <label>
+      <span class="label-row">AI portrayal <span class="info" data-tip="How the film predominantly renders AI itself: Risk (threat-coded), Benefit (helpful or positive), Neutral (mostly instrumental), or Complex (mixed, ambivalent, or contested). Orthogonal to the futures category — e.g. a Dystopia can still portray its AI as Complex rather than purely Risk.">?</span></span>
+      <select id="fPortrayal">
+        <option value="">All</option>
+        <option value="Risk">Risk</option>
+        <option value="Benefit">Benefit</option>
+        <option value="Neutral">Neutral</option>
+        <option value="Complex">Complex</option>
+      </select>
+    </label>
+    <label class="checkbox-row">
+      <input type="checkbox" id="fNotes"> Has notes (edge cases)
+    </label>
+    <label>
+      Sort
+      <select id="sort">
+        <option value="year-asc">Year (oldest first)</option>
+        <option value="year-desc">Year (newest first)</option>
+        <option value="title">Title (A–Z)</option>
+        <option value="country">Country (A–Z)</option>
+      </select>
+    </label>
+    <div class="actions">
+      <span id="active-filters" style="font-size: 12px; color: var(--ink-faint);"></span>
+      <button id="reset">Reset filters</button>
+    </div>
+  </div>
+
+  <div class="results-meta">
+    <span id="resultCount"></span>
+  </div>
+
+  <div id="results"></div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p>&copy; Andrew Maynard 2026 &middot; Released under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener"><span class="cc-badge">CC BY 4.0</span></a> &mdash; share and adapt freely with attribution.</p>
+    <p>More work at <a href="https://andrewmaynard.net" target="_blank" rel="noopener">andrewmaynard.net</a>.</p>
+  </div>
+</footer>
+
+<script>
+let CORPUS = [];
+
+const $ = id => document.getElementById(id);
+
+// ---------- loading ----------
+
+async function tryAutoLoad() {
+  try {
+    const r = await fetch('corpus.json');
+    if (!r.ok) throw new Error('fetch failed');
+    const data = await r.json();
+    onLoaded(data);
+  } catch (e) {
+    // file:// or no server — fall back to picker UI
+  }
+}
+
+function readFile(file) {
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(reader.result);
+      if (!Array.isArray(data)) throw new Error('expected an array');
+      onLoaded(data);
+    } catch (err) {
+      $('loadErr').textContent = 'Could not parse: ' + err.message;
+    }
+  };
+  reader.readAsText(file);
+}
+
+$('fileInput').addEventListener('change', e => {
+  if (e.target.files[0]) readFile(e.target.files[0]);
+});
+
+const loader = $('loader');
+['dragenter', 'dragover'].forEach(ev =>
+  loader.addEventListener(ev, e => { e.preventDefault(); loader.classList.add('dragover'); })
+);
+['dragleave', 'drop'].forEach(ev =>
+  loader.addEventListener(ev, e => { e.preventDefault(); loader.classList.remove('dragover'); })
+);
+loader.addEventListener('drop', e => {
+  if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]);
+});
+
+function onLoaded(data) {
+  CORPUS = data;
+  $('loader').hidden = true;
+  $('intro').hidden = false;
+  $('app').hidden = false;
+  $('headerCount').textContent = `${CORPUS.length} films`;
+  populateFilters();
+  render();
+}
+
+// ---------- filters ----------
+
+function uniqueValues(key) {
+  const set = new Set();
+  for (const f of CORPUS) {
+    const v = f[key];
+    if (Array.isArray(v)) v.forEach(x => x && set.add(x));
+    else if (v) set.add(v);
+  }
+  return [...set].sort();
+}
+
+function populateFilters() {
+  const fill = (sel, vals) => {
+    for (const v of vals) {
+      const o = document.createElement('option');
+      o.value = v;
+      o.textContent = v;
+      sel.appendChild(o);
+    }
+  };
+  fill($('fCountry'), uniqueValues('country'));
+  fill($('fLanguage'), uniqueValues('language'));
+  fill($('fFranchise'), uniqueValues('franchise'));
+
+  const decades = new Set();
+  for (const f of CORPUS) decades.add(Math.floor(f.year / 10) * 10);
+  fill($('fDecade'), [...decades].sort().map(d => `${d}s`));
+}
+
+['q', 'fCountry', 'fLanguage', 'fDecade', 'fFranchise', 'fFuture', 'fPortrayal', 'fNotes', 'sort']
+  .forEach(id => $(id).addEventListener('input', render));
+
+$('reset').addEventListener('click', () => {
+  $('q').value = '';
+  $('fCountry').value = '';
+  $('fLanguage').value = '';
+  $('fDecade').value = '';
+  $('fFranchise').value = '';
+  $('fFuture').value = '';
+  $('fPortrayal').value = '';
+  $('fNotes').checked = false;
+  $('sort').value = 'year-asc';
+  render();
+});
+
+// ---------- search/filter ----------
+
+function searchableText(film) {
+  const fo = (film.analyses && film.analyses.futures_orientation) || {};
+  return [
+    film.title,
+    film.original_title,
+    film.synopsis_ai,
+    film.ai_future_link,
+    film.depicted_world,
+    film.resolution,
+    film.tonal_register,
+    film.critical_context,
+    film.notes,
+    film.ai_type,
+    film.ai_role,
+    film.source_material,
+    fo.primary || '',
+    fo.secondary || '',
+    fo.justification || '',
+    (film.analyses && film.analyses.ai_portrayal) || '',
+    (film.themes || []).join(' '),
+    (film.director || []).join(' '),
+    (film.country || []).join(' '),
+    film.franchise || ''
+  ].join(' ').toLowerCase();
+}
+
+function filterCorpus() {
+  const q = $('q').value.trim().toLowerCase();
+  const country = $('fCountry').value;
+  const lang = $('fLanguage').value;
+  const decade = $('fDecade').value;
+  const franchise = $('fFranchise').value;
+  const future = $('fFuture').value;
+  const portrayal = $('fPortrayal').value;
+  const notesOnly = $('fNotes').checked;
+
+  return CORPUS.filter(f => {
+    if (q && !searchableText(f).includes(q)) return false;
+    if (country && !(f.country || []).includes(country)) return false;
+    if (lang && !(f.language || []).includes(lang)) return false;
+    if (decade) {
+      const d = parseInt(decade, 10);
+      if (f.year < d || f.year >= d + 10) return false;
+    }
+    if (franchise && f.franchise !== franchise) return false;
+    if (future) {
+      const fo = (f.analyses && f.analyses.futures_orientation) || {};
+      if (fo.primary !== future && fo.secondary !== future) return false;
+    }
+    if (portrayal) {
+      const p = (f.analyses && f.analyses.ai_portrayal) || '';
+      if (p !== portrayal) return false;
+    }
+    if (notesOnly && !(f.notes && f.notes.trim())) return false;
+    return true;
+  });
+}
+
+function sortFilms(films) {
+  const mode = $('sort').value;
+  const sorted = [...films];
+  if (mode === 'year-asc') sorted.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+  else if (mode === 'year-desc') sorted.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
+  else if (mode === 'title') sorted.sort((a, b) => a.title.localeCompare(b.title));
+  else if (mode === 'country') sorted.sort((a, b) => (a.country[0] || '').localeCompare(b.country[0] || ''));
+  return sorted;
+}
+
+// ---------- render ----------
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c =>
+    ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function highlight(text, q) {
+  const safe = escapeHtml(text || '');
+  if (!q) return safe;
+  const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+  return safe.replace(re, '<mark>$1</mark>');
+}
+
+function pillClick(filterId, value) {
+  return `onclick="event.stopPropagation(); document.getElementById('${filterId}').value=${JSON.stringify(value)}; document.getElementById('${filterId}').dispatchEvent(new Event('input'));"`;
+}
+
+function themeClick(theme) {
+  return `onclick="event.stopPropagation(); document.getElementById('q').value=${JSON.stringify(theme)}; document.getElementById('q').dispatchEvent(new Event('input'));"`;
+}
+
+function renderFilm(film, q) {
+  const titleLine = `
+    <h2>${highlight(film.title, q)}</h2>
+    <span class="year">(${film.year})</span>
+    ${film.original_title && film.original_title !== film.title
+      ? `<span class="original">${escapeHtml(film.original_title)}</span>` : ''}
+  `;
+
+  const meta = [
+    `<span><strong>Dir.</strong> ${film.director.map(escapeHtml).join(', ')}</span>`,
+    `<span>${film.country.map(c =>
+      `<span class="pill" ${pillClick('fCountry', c)}>${escapeHtml(c)}</span>`
+    ).join(', ')}</span>`,
+    `<span>${film.language.map(escapeHtml).join(', ')}</span>`,
+    film.franchise
+      ? `<span><strong>Franchise:</strong> <span class="pill" ${pillClick('fFranchise', film.franchise)}>${escapeHtml(film.franchise)}</span></span>`
+      : '',
+    `<span><strong>Source:</strong> ${escapeHtml(film.source_material)}</span>`
+  ].filter(Boolean).join('');
+
+  const ai = `
+    <div class="film-ai"><span class="lbl">AI type</span>${highlight(film.ai_type, q)}</div>
+    <div class="film-ai"><span class="lbl">AI role</span>${highlight(film.ai_role, q)}</div>
+  `;
+
+  const syn = `<div class="film-syn">${highlight(film.synopsis_ai, q)}</div>`;
+
+  const world = film.depicted_world
+    ? `<div class="film-world"><span class="lbl">Depicted world</span>${highlight(film.depicted_world, q)}</div>`
+    : '';
+
+  const futureLink = film.ai_future_link
+    ? `<div class="film-future"><span class="lbl">AI &rarr; future</span>${highlight(film.ai_future_link, q)}</div>`
+    : '';
+
+  const resolution = film.resolution
+    ? `<div class="film-resolution"><span class="lbl">Resolution</span>${highlight(film.resolution, q)}</div>`
+    : '';
+
+  const tonal = film.tonal_register
+    ? `<div class="film-tone"><span class="lbl">Tonal register</span>${highlight(film.tonal_register, q)}</div>`
+    : '';
+
+  const fo = (film.analyses && film.analyses.futures_orientation) || null;
+  const portrayal = (film.analyses && film.analyses.ai_portrayal) || null;
+  const classifications = (fo && fo.primary) || portrayal
+    ? `<div class="film-classifications">
+        ${fo && fo.primary ? `
+          <div class="classif-row">
+            <span class="lbl">Futures orientation</span>
+            <span class="badge badge-${escapeHtml(fo.primary)}" ${pillClick('fFuture', fo.primary)}>${escapeHtml(fo.primary)}</span>
+            ${fo.secondary ? `<span class="badge badge-${escapeHtml(fo.secondary)} secondary" ${pillClick('fFuture', fo.secondary)}>${escapeHtml(fo.secondary)} (sec.)</span>` : ''}
+          </div>
+          ${fo.justification ? `<div class="classif-justification">${highlight(fo.justification, q)}</div>` : ''}
+        ` : ''}
+        ${portrayal ? `
+          <div class="classif-row">
+            <span class="lbl">AI portrayal</span>
+            <span class="badge badge-${escapeHtml(portrayal)}" ${pillClick('fPortrayal', portrayal)}>${escapeHtml(portrayal)}</span>
+          </div>
+        ` : ''}
+      </div>`
+    : '';
+
+  const themes = film.themes && film.themes.length
+    ? `<div class="themes">${film.themes.map(t =>
+        `<span class="theme" ${themeClick(t)}>${escapeHtml(t)}</span>`
+      ).join('')}</div>`
+    : '';
+
+  const critical = film.critical_context && film.critical_context.trim()
+    ? `<div class="film-critical"><span class="lbl">Critical context</span>${highlight(film.critical_context, q)}</div>`
+    : '';
+
+  const notes = film.notes && film.notes.trim()
+    ? `<div class="notes"><span class="lbl">Note</span>${highlight(film.notes, q)}</div>`
+    : '';
+
+  return `
+    <article class="film">
+      <div class="film-head">${titleLine}</div>
+      <div class="film-meta">${meta}</div>
+      ${ai}
+      ${syn}
+      ${world}
+      ${futureLink}
+      ${resolution}
+      ${tonal}
+      ${classifications}
+      ${themes}
+      ${critical}
+      ${notes}
+    </article>
+  `;
+}
+
+function render() {
+  const filtered = sortFilms(filterCorpus());
+  const q = $('q').value.trim().toLowerCase();
+  const total = CORPUS.length;
+
+  $('resultCount').textContent =
+    filtered.length === total
+      ? `Showing all ${total}`
+      : `Showing ${filtered.length} of ${total}`;
+
+  // active filters summary
+  const parts = [];
+  if ($('fCountry').value) parts.push(`country: ${$('fCountry').value}`);
+  if ($('fLanguage').value) parts.push(`language: ${$('fLanguage').value}`);
+  if ($('fDecade').value) parts.push(`decade: ${$('fDecade').value}`);
+  if ($('fFranchise').value) parts.push(`franchise: ${$('fFranchise').value}`);
+  if ($('fFuture').value) parts.push(`future: ${$('fFuture').value}`);
+  if ($('fPortrayal').value) parts.push(`AI portrayal: ${$('fPortrayal').value}`);
+  if ($('fNotes').checked) parts.push('with notes');
+  if ($('q').value.trim()) parts.push(`"${$('q').value.trim()}"`);
+  $('active-filters').textContent = parts.length ? parts.join(' · ') : '';
+
+  $('results').innerHTML = filtered.length
+    ? filtered.map(f => renderFilm(f, q)).join('')
+    : '<div class="empty">No films match the current filters.</div>';
+}
+
+tryAutoLoad();
+</script>
+
+</body>
+</html>
