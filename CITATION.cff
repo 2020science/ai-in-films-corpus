@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this corpus, please cite it as below."
+title: "AI-in-Films Corpus"
+abstract: >-
+  A curated international corpus of 169 feature films (1927–2026) in which
+  artificial intelligence is a primary plot driver. Each entry is annotated
+  for the kind of future the film depicts and how AI is portrayed within it.
+type: dataset
+authors:
+  - family-names: Maynard
+    given-names: Andrew
+    website: "https://andrewmaynard.net"
+version: "1.0"
+date-released: "2026-05-15"
+license: CC-BY-4.0
+repository-code: "https://github.com/2020science/ai-in-films-corpus"
+url: "https://github.com/2020science/ai-in-films-corpus"
+keywords:
+  - artificial intelligence
+  - AI in film
+  - film studies
+  - futures studies
+  - science fiction cinema
+  - AI in popular culture
+  - corpus
+  - dataset
