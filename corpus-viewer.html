@@ -2,7 +2,88 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>AI-in-Films Corpus Viewer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-in-Films Corpus — 169 films, 1927–2026 | Andrew Maynard</title>
+<meta name="description" content="An annotated corpus of 169 feature films (1927–2026) in which AI drives the plot, classified by the kind of future each film depicts and how it portrays AI.">
+<meta name="author" content="Andrew Maynard">
+<link rel="canonical" href="https://andrewmaynard.net/aimoviefutures/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andrew Maynard">
+<meta property="og:title" content="AI-in-Films Corpus — 169 films, 1927–2026">
+<meta property="og:description" content="An annotated corpus of feature films in which AI drives the plot, classified by the kind of future each film depicts and how it portrays AI. Most are not dystopian.">
+<meta property="og:url" content="https://andrewmaynard.net/aimoviefutures/">
+<meta property="og:image" content="https://andrewmaynard.net/aimoviefutures/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI-in-Films Corpus — 169 films, 1927–2026">
+<meta name="twitter:description" content="An annotated corpus of feature films in which AI drives the plot, classified by the kind of future each film depicts and how it portrays AI. Most are not dystopian.">
+<meta name="twitter:image" content="https://andrewmaynard.net/aimoviefutures/preview.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a5d8f'/%3E%3Crect x='8' y='9' width='16' height='14' rx='2' fill='%23ffffff'/%3E%3Crect x='4' y='10' width='3' height='3' rx='0.5' fill='%23ffffff'/%3E%3Crect x='4' y='19' width='3' height='3' rx='0.5' fill='%23ffffff'/%3E%3Crect x='25' y='10' width='3' height='3' rx='0.5' fill='%23ffffff'/%3E%3Crect x='25' y='19' width='3' height='3' rx='0.5' fill='%23ffffff'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "AI-in-Films Corpus",
+  "description": "An annotated corpus of 169 feature films from 1927 to 2026, spanning 31 countries and 21 languages, in which artificial intelligence is a primary plot driver. Each film is classified on two orthogonal dimensions: the kind of future the film's AI makes legible (eight categories — Dystopia, Utopia, Protopia, Continuation, Inheritance, Supersession, Heterogeneous, Agonistic) and how the film portrays the AI itself (Risk, Benefit, Neutral, Complex). Entries also record synopsis, depicted world, resolution, tonal register, themes, critical context, and a written justification for every classification.",
+  "url": "https://andrewmaynard.net/aimoviefutures/",
+  "sameAs": "https://github.com/2020science/ai-in-films-corpus",
+  "version": "1.0",
+  "datePublished": "2026-05-15",
+  "dateModified": "2026-05-15",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "temporalCoverage": "1927/2026",
+  "keywords": [
+    "artificial intelligence",
+    "AI in film",
+    "science fiction cinema",
+    "film studies",
+    "futures studies",
+    "AI narratives",
+    "dystopia",
+    "utopia",
+    "protopia"
+  ],
+  "creator": {
+    "@type": "Person",
+    "name": "Andrew Maynard",
+    "url": "https://andrewmaynard.net",
+    "sameAs": [
+      "https://andrewmaynard.net",
+      "https://futureofbeinghuman.asu.edu/"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Arizona State University",
+      "url": "https://www.asu.edu/"
+    }
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Futures orientation",
+      "description": "The kind of future the film's AI makes legible, classified as one of eight categories: Dystopia, Utopia, Protopia, Continuation, Inheritance, Supersession, Heterogeneous, or Agonistic."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "AI portrayal",
+      "description": "How the film predominantly renders the AI itself: Risk, Benefit, Neutral, or Complex."
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "corpus.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://andrewmaynard.net/aimoviefutures/corpus.json"
+    }
+  ],
+  "citation": "Maynard, Andrew (2026). AI-in-Films Corpus, Version 1.0. https://github.com/2020science/ai-in-films-corpus"
+}
+</script>
 <style>
   :root {
     --bg: #faf9f7;
@@ -88,8 +169,8 @@
     margin: 0 auto;
   }
   .intro h2 {
-    margin: 0 0 8px;
-    font-size: 22px;
+    margin: 0 0 10px;
+    font-size: 27px;
     font-weight: 600;
     letter-spacing: -0.01em;
     color: var(--ink);
@@ -101,8 +182,62 @@
     line-height: 1.6;
     max-width: 780px;
   }
-  main {
+  .intro p.byline {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--ink);
+  }
+  .intro p.byline a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(42, 93, 143, 0.35);
+  }
+  .intro p.byline a:hover { border-bottom-color: var(--accent); }
+  .intro .sep {
+    color: var(--ink-faint);
+    padding: 0 7px;
+  }
+  footer .about-inner {
     max-width: 1100px;
+    margin: 0 auto 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 70px;
+  }
+  footer .about-inner h3 {
+    margin: 0 0 9px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  footer .about-inner p {
+    margin: 0 0 9px;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    line-height: 1.6;
+    max-width: 860px;
+  }
+  footer .about-inner p:last-child { margin-bottom: 0; }
+  footer .about-inner .version-line { color: var(--ink-soft); }
+  footer .about-inner .cite-line {
+    margin-top: 11px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+  }
+  footer .about-inner code {
+    background: var(--tag-bg);
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-size: 11.5px;
+  }
+  main {
+    /* 1100 + the 2x28 padding, so main's *content* is 1100 wide and lines up
+       with .intro-inner / .footer-inner, which are 1100 boxes sitting inside
+       28px of parent padding. Without the +56 these diverge above ~1156px. */
+    max-width: 1156px;
     margin: 0 auto;
     padding: 24px 28px 80px;
   }
@@ -124,6 +259,10 @@
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.04em;
+    /* grid items default to min-width:auto, which lets a dropdown with long
+       options (franchise/language names) force the whole page wider than the
+       viewport. Allow the column to shrink instead. */
+    min-width: 0;
   }
   .controls .label-row {
     display: flex;
@@ -183,6 +322,26 @@
   .controls .full {
     grid-column: 1 / -1;
   }
+  .controls .search-row {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .controls .search-row input[type="search"] {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-top: 0;
+  }
+  .controls .search-row select {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 50%;
+    margin-top: 0;
+    color: var(--ink-soft);
+    text-transform: none;
+    letter-spacing: 0;
+  }
   .controls input[type="search"],
   .controls input[type="number"],
   .controls select {
@@ -194,6 +353,9 @@
     font-size: 14px;
     color: var(--ink);
     background: #fff;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
   }
   .controls input[type="search"]:focus,
   .controls input[type="number"]:focus,
@@ -546,9 +708,15 @@
   @media (max-width: 700px) {
     .controls { grid-template-columns: 1fr 1fr; }
     header { padding: 12px 18px; }
+    header h1 { white-space: nowrap; }
+    header .tagline { display: none; }
+    /* side-by-side would squeeze the search box to ~145px on a phone */
+    .controls .search-row { flex-direction: column; gap: 6px; }
+    .controls .search-row select { width: 100%; max-width: 100%; }
     main { padding: 18px; }
     .intro { padding: 22px 18px 18px; }
-    .intro h2 { font-size: 19px; }
+    .intro h2 { font-size: 22px; }
+    .intro p { font-size: 14px; }
     footer { padding: 18px; }
   }
 </style>
@@ -558,7 +726,7 @@
 <header>
   <div class="brand">
     <h1>AI-in-Films Corpus</h1>
-    <span class="tagline">A futures-focuses assessment of AI in movies</span>
+    <span class="tagline">A futures-focused assessment of AI in movies</span>
   </div>
   <div class="header-right">
     <span class="count" id="headerCount"></span>
@@ -572,10 +740,11 @@
   </div>
 </header>
 
-<section class="intro" id="intro" hidden>
+<section class="intro" id="intro">
   <div class="intro-inner">
     <h2>Browsing AI in cinema, 1927–2026</h2>
-    <p>A curated and annotated international corpus of feature films in which artificial intelligence is a primary plot driver. Each entry is annotated based on the kind of future the film depicts and how AI is portrayed as contributing to this, based on underlying research (see GitHub repo got more). The corpus was developed to explore how AI as portrayed in movies is associated with different categories of futures (8 categories from dystopian and protopian to utopian).</p>
+    <p class="byline">Compiled by <a href="https://andrewmaynard.net">Andrew Maynard</a>, Professor of Advanced Technology Transitions and Director of the <a href="https://futureofbeinghuman.asu.edu/">Future of Being Human</a> initiative at Arizona State University<span class="sep">·</span><a href="https://www.futureofbeinghuman.com/p/ai-movies-may-be-less-dystopian-than-we-think">The essay behind it</a><span class="sep">·</span><a href="https://github.com/2020science/ai-in-films-corpus">Methodology and data on GitHub</a><span class="sep">·</span><a href="#about">About this corpus</a></p>
+    <p>A curated and annotated international corpus of feature films in which artificial intelligence is a primary plot driver. Each entry is annotated for the kind of future the film depicts — eight categories running from dystopia through continuation and protopia to utopia — and for how the film portrays the AI itself. It was built to test a widely repeated assumption: that AI in cinema is overwhelmingly a story about dystopia. On this evidence it isn't. Dystopia only accounts for 32% of the corpus, and even shows a downward trend — from half of the earliest films to about a quarter of those made since 2020.</p>
   </div>
 </section>
 
@@ -590,8 +759,20 @@
 <main id="app" hidden>
   <div class="controls">
     <label class="full">
-      Search (title, synopsis, themes, notes, AI type/role)
-      <input type="search" id="q" placeholder="e.g. uploaded, alignment, replicant, Japan">
+      Search
+      <span class="search-row">
+        <input type="search" id="q" placeholder="e.g. uploaded, alignment, replicant, Japan">
+        <select id="qScope" aria-label="Fields to search">
+          <option value="all">in all fields</option>
+          <option value="title">in title</option>
+          <option value="director">in director</option>
+          <option value="themes">in themes</option>
+          <option value="ai">in AI type &amp; role</option>
+          <option value="synopsis">in synopsis &amp; description</option>
+          <option value="analysis">in classification &amp; justification</option>
+          <option value="critical">in critical context &amp; notes</option>
+        </select>
+      </span>
     </label>
     <label>
       Country
@@ -659,9 +840,17 @@
 </main>
 
 <footer>
+  <div class="about-inner" id="about">
+    <h3>About this corpus</h3>
+    <p class="version-line"><strong>Version 1.0</strong>, 15 May 2026 &middot; 169 films &middot; 31 countries &middot; 21 languages &middot; 1927&ndash;2026</p>
+    <p>Compiled by Andrew Maynard working with Claude Code, directed and reviewed at every stage &mdash; a capable but, as the accompanying essay puts it, not-always-reliable research assistant.</p>
+    <p>The classifications are interpretive judgments rather than settled fact. Films are classified by the future their AI makes legible in the film's argument, not by the state of the world in the closing scene &mdash; so a cautionary film whose threat is contained at the last minute still counts as a warning. The <a href="https://github.com/2020science/ai-in-films-corpus/blob/main/codebook.md" target="_blank" rel="noopener">codebook</a> sets out the rules, and every film carries a written justification, so any individual call can be inspected and argued with.</p>
+    <p>The <code>critical_context</code> field should be treated as a guide to the relevant scholarship rather than a verified citation list; consult the named sources directly.</p>
+    <p class="cite-line">Cite as: Maynard, Andrew (2026). <em>AI-in-Films Corpus</em>, Version 1.0. https://github.com/2020science/ai-in-films-corpus</p>
+  </div>
   <div class="footer-inner">
     <p>&copy; Andrew Maynard 2026 &middot; Released under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener"><span class="cc-badge">CC BY 4.0</span></a> &mdash; share and adapt freely with attribution.</p>
-    <p>Updated May 14, 2026 &middot; <a href="https://andrewmaynard.net" target="_blank" rel="noopener">andrewmaynard.net</a> &middot; <a href="https://github.com/2020science/ai-in-films-corpus" target="_blank" rel="noopener">GitHub</a></p>
+    <p>Corpus version 1.0, May 15, 2026 &middot; page updated August 9, 2026 &middot; <a href="https://andrewmaynard.net" target="_blank" rel="noopener">andrewmaynard.net</a> &middot; <a href="https://github.com/2020science/ai-in-films-corpus" target="_blank" rel="noopener">GitHub</a></p>
   </div>
 </footer>
 
@@ -752,11 +941,12 @@ function populateFilters() {
   fill($('fDecade'), [...decades].sort().map(d => `${d}s`));
 }
 
-['q', 'fCountry', 'fLanguage', 'fDecade', 'fFranchise', 'fFuture', 'fPortrayal', 'fNotes', 'sort']
+['q', 'qScope', 'fCountry', 'fLanguage', 'fDecade', 'fFranchise', 'fFuture', 'fPortrayal', 'fNotes', 'sort']
   .forEach(id => $(id).addEventListener('input', render));
 
 $('reset').addEventListener('click', () => {
   $('q').value = '';
+  $('qScope').value = 'all';
   $('fCountry').value = '';
   $('fLanguage').value = '';
   $('fDecade').value = '';
@@ -770,7 +960,36 @@ $('reset').addEventListener('click', () => {
 
 // ---------- search/filter ----------
 
-function searchableText(film) {
+// Which fields each search scope looks at. Keys match the dropdown values on
+// #qScope; 'all' is handled separately below.
+const SEARCH_SCOPES = {
+  title: film => [film.title, film.original_title],
+  director: film => film.director || [],
+  themes: film => film.themes || [],
+  ai: film => [film.ai_type, film.ai_role],
+  synopsis: film => [
+    film.synopsis_ai,
+    film.ai_future_link,
+    film.depicted_world,
+    film.resolution,
+    film.tonal_register
+  ],
+  analysis: film => {
+    const fo = (film.analyses && film.analyses.futures_orientation) || {};
+    return [
+      fo.primary,
+      fo.secondary,
+      fo.justification,
+      (film.analyses && film.analyses.ai_portrayal)
+    ];
+  },
+  critical: film => [film.critical_context, film.notes]
+};
+
+function searchableText(film, scope) {
+  const pick = SEARCH_SCOPES[scope];
+  if (pick) return pick(film).filter(Boolean).join(' ').toLowerCase();
+
   const fo = (film.analyses && film.analyses.futures_orientation) || {};
   return [
     film.title,
@@ -798,6 +1017,7 @@ function searchableText(film) {
 
 function filterCorpus() {
   const q = $('q').value.trim().toLowerCase();
+  const scope = $('qScope').value;
   const country = $('fCountry').value;
   const lang = $('fLanguage').value;
   const decade = $('fDecade').value;
@@ -807,7 +1027,7 @@ function filterCorpus() {
   const notesOnly = $('fNotes').checked;
 
   return CORPUS.filter(f => {
-    if (q && !searchableText(f).includes(q)) return false;
+    if (q && !searchableText(f, scope).includes(q)) return false;
     if (country && !(f.country || []).includes(country)) return false;
     if (lang && !(f.language || []).includes(lang)) return false;
     if (decade) {
@@ -975,7 +1195,13 @@ function render() {
   if ($('fFuture').value) parts.push(`future: ${$('fFuture').value}`);
   if ($('fPortrayal').value) parts.push(`AI portrayal: ${$('fPortrayal').value}`);
   if ($('fNotes').checked) parts.push('with notes');
-  if ($('q').value.trim()) parts.push(`"${$('q').value.trim()}"`);
+  if ($('q').value.trim()) {
+    const scopeSel = $('qScope');
+    const scopeLabel = scopeSel.value === 'all'
+      ? ''
+      : ' ' + scopeSel.options[scopeSel.selectedIndex].textContent;
+    parts.push(`"${$('q').value.trim()}"${scopeLabel}`);
+  }
   $('active-filters').textContent = parts.length ? parts.join(' · ') : '';
 
   $('results').innerHTML = filtered.length

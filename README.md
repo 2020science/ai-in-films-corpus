@@ -57,7 +57,7 @@ print(f"{len(protopia)} Protopia films")
 
 If you use this corpus, please cite as:
 
-> Maynard, Andrew (2026). *AI-in-Films Corpus*. Version 1.0. https://github.com/[username]/ai-in-films-corpus
+> Maynard, Andrew (2026). *AI-in-Films Corpus*. Version 1.0. https://github.com/2020science/ai-in-films-corpus
 
 ## License
 
